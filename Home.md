@@ -102,3 +102,26 @@ Select “Create Function.” You should get a confirmation: “Congratulations!
 
 ### Step 4: Configure and test your code
 
+**Got your ARN? Now go back to your other open tab:**
+
+1. Return to your developer console, where you should still be in the Configuration tab
+
+![](https://m.media-amazon.com/images/G/01/moile-apps/dex/alexa/amazon-alexa-skill-step-4-001-v2-jan-31-2017.png)
+
+2. For Endpoint, select the “Lambda ARN (Amazon Resource Name)” radio button, then paste in the ARN
+3. Select “No” for Account Linking
+4. Select "Next"
+
+**You have now completed the initial development of your skill.**
+
+### Test Your Skill
+
+![](https://images-na.ssl-images-amazon.com/images/G/01/mobile-apps/dex/alexa/new-skill-step-03-sh-03.jpg)
+
+1. In the Service Simulator, type “open Times Tables” (or your custom name) and select “Ask Times Tables”
+
+![](https://drive.google.com/uc?id=0B3kYudVH7iLbd0Y0cHY0bk0zTzA)
+
+You should see the formatted JSON request from the Alexa Service and the response coming back. Verify that you get a correct Lambda response, and notice the card output. 
+
+You can also test with your device. Assuming your Echo device is online (and logged in with the same account as your developer account), you should now see your skill enabled in the Alexa app.
