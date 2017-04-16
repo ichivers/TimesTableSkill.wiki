@@ -73,3 +73,32 @@ With AWS Lambda, you upload code, and it runs with zero administration on your p
 
 ![](https://drive.google.com/uc?id=0B3kYudVH7iLbZjlFdE1UTkp0V2s)
 
+7. Download the release [TimeTableSkill.zip](https://github.com/ichivers/TimesTableSkill/releases/download/1.0.0.0/TimesTableSkill.zip) that you will need in the next step
+
+8. Under “Code Entry Type” select “Upload a .Zip File” and upload this zip file we generated above.
+
+![](https://drive.google.com/uc?id=0B3kYudVH7iLbZkRsQjdGNWg5SFU)
+
+9. Select “index.handler” from the Handler dropdown
+10. Drop down the “Role” menu to create or select an existing role
+
+![](https://images-na.ssl-images-amazon.com/images/G/01/mobile-apps/dex/alexa/new-skill-step-02-sh-07.jpg)
+
+**Select “Create a custom role” to open a new tab in the IAM Management Console, then:**
+
+11. Accept the defaults to create a new IAM Role called “lambda_basic_execution”
+12. Select “Allow” in the lower right corner and you will be returned to your Lambda function
+13. Keep the default Advanced settings. Select “Next” and review
+
+![](https://m.media-amazon.com/images/G/01/moile-apps/dex/alexa/new-skill-step-02-sh-08-jan-31-2017.png)
+
+Select “Create Function.” You should get a confirmation: “Congratulations! Your Lambda function "Times Tables" has been successfully created.”
+
+14. Add an Alexa Trigger to your Lambda Function
+
+![](https://drive.google.com/uc?id=0B3kYudVH7iLbdGp5MW1TREZQaGs)
+
+15. From the upper right-hand corner, copy the ARN number (The ARN starts with “arn:aws:lambda:us-east-“ and ends with your function name.)
+
+### Step 4: Configure and test your code
+
