@@ -19,3 +19,57 @@ Once you’re logged in:
 Give your skill a name and invocation name “Times Tables.” Users will say, “Alexa, launch Times Tables” to interact with the skill. Make sure tou change the Language to English (U.K.).
 
 ![](https://drive.google.com/uc?id=0B3kYudVH7iLbVmMxUndlZ3VTc2s)
+
+### Step 2: Iteraction Model
+
+Intents are actions that respond to a user's spoken request.  Copy and paste the Times Tables intents below into the Intent Schema.
+
+`
+{
+  "intents": [
+    {
+      "slots": [
+        {
+          "name": "number",
+          "type": "AMAZON.NUMBER"
+        }
+      ],
+      "intent": "AnswerIntent"
+    },
+    {
+      "intent": "AMAZON.HelpIntent"
+    },
+    {
+      "intent": "AMAZON.StopIntent"
+    },
+    {
+      "intent": "AMAZON.CancelIntent"
+    }
+  ]
+}
+`
+
+Utterances are a list of possible things that a user might say when interacting with your skill. Since we're only expecting the user to tell us numbers, we don't need anything here.
+
+### Step 3: Upload code into AWS Lambda
+
+With AWS Lambda, you upload code, and it runs with zero administration on your part. It has its own console, so:
+
+1. Open a new tab (without closing your other developer console), then open (or create) your free developer account at [aws.amazon.com](https://console.aws.amazon.com/console/home). This is your Amazon Web Services (AWS) Management console.
+
+![](https://m.media-amazon.com/images/G/01/moile-apps/dex/alexa/new-skill-step-02-sh-02-jan-31-2017.png)
+
+2. From Services, select Lambda to sign into your console. Click here to visit the Lambda section of AWS.
+
+![](https://m.media-amazon.com/images/G/01/moile-apps/dex/alexa/new-skill-step-02-sh-021-v2-jan-31-2017.png)
+
+3. Select “Create a Lambda function”
+4. At the bottom of the “Select Blueprint” page, select “Skip.” If there is no option to skip, use the sidebar menu items to select “Configure function”
+5. Configure triggers, Click in the box and select Alexa Skills Kit, then “Next”
+
+![](https://images-na.ssl-images-amazon.com/images/G/01/mobile-apps/dex/alexa/new-skill-step-03-sh-003.jpg)
+
+6. Under “Configure Function,” enter the name and description for your skill
+
+![](https://drive.google.com/uc?id=0B3kYudVH7iLbZjlFdE1UTkp0V2s)
+
